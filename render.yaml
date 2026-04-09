@@ -1,6 +1,7 @@
 services:
   - type: web
     name: mvt-backend
+    plan: free
     env: python
     rootDir: backend
     buildCommand: "./build.sh"
